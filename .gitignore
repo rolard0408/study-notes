@@ -1,0 +1,14 @@
+# 打包备份不入库（内容本身已被 git 版本管理）
+*.zip
+*.7z
+
+# 版权材料不入库
+*.pdf
+
+# 内部工作文件
+_work/
+PROJECT_STATUS.md
+
+# 系统杂项
+desktop.ini
+Thumbs.db
